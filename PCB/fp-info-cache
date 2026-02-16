@@ -1,4 +1,4 @@
-25235323787829634
+25237093317891473
 2N2222A
 TO92254P470H750-3
 
@@ -71317,6 +71317,13 @@ BGA 144 0.8
 144
 Package_BGA
 LFBGA-153_11.5x13mm_Layout14x14_P0.5mm
+JEDEC eMMC AN BGA-153, 11.5x13.0mm, 153 Ball, 14x14 Layout, 0.5mm Pitch, generated with kicad-footprint-generator ipc_bga_generator.py, https://www.jedec.org/sites/default/files/docs/MO-276F.pdf
+BGA 153 0.5
+0
+153
+153
+Package_BGA
+LFBGA-153_11.5x13mm_Layout14x14_P0.5mm_1
 JEDEC eMMC AN BGA-153, 11.5x13.0mm, 153 Ball, 14x14 Layout, 0.5mm Pitch, generated with kicad-footprint-generator ipc_bga_generator.py, https://www.jedec.org/sites/default/files/docs/MO-276F.pdf
 BGA 153 0.5
 0

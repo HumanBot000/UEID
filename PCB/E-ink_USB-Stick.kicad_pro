@@ -48,7 +48,7 @@
         "silk_text_thickness": 0.15,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.5
+          "min_clearance": 0.3
         }
       },
       "diff_pair_dimensions": [
@@ -138,7 +138,7 @@
         "min_through_hole_diameter": 0.2,
         "min_track_width": 0.1,
         "min_via_annular_width": 0.1,
-        "min_via_diameter": 0.5,
+        "min_via_diameter": 0.4,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
       },
@@ -188,9 +188,7 @@
       ],
       "track_widths": [
         0.0,
-        0.1,
-        0.15,
-        0.25
+        0.0508
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -222,10 +220,6 @@
         {
           "diameter": 0.0,
           "drill": 0.0
-        },
-        {
-          "diameter": 0.4,
-          "drill": 0.2
         }
       ],
       "zones_allow_external_fillets": false
@@ -481,7 +475,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.1,
+        "clearance": 0.10024,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -492,10 +486,50 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
-        "via_diameter": 0.4,
-        "via_drill": 0.2,
+        "track_width": 0.1524,
+        "via_diameter": 0.25,
+        "via_drill": 0.1,
         "wire_width": 6
+      },
+      {
+        "clearance": 0.0508,
+        "name": "Power 500mA",
+        "pcb_color": "rgb(255, 147, 5)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2032,
+        "via_diameter": 0.4,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.254,
+        "name": "USB Data",
+        "pcb_color": "rgb(67, 255, 35)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.127,
+        "via_diameter": 0.3,
+        "via_drill": 0.2
+      },
+      {
+        "clearance": 0.2048,
+        "name": "USB SS",
+        "pcb_color": "rgb(255, 4, 0)",
+        "priority": 3,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.1016,
+        "via_diameter": 0.3,
+        "via_drill": 0.2
+      },
+      {
+        "clearance": 0.254,
+        "name": "eMMC Data",
+        "pcb_color": "rgb(73, 69, 255)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.127,
+        "via_diameter": 0.3,
+        "via_drill": 0.2
       }
     ],
     "meta": {
@@ -503,7 +537,36 @@
     },
     "net_colors": null,
     "netclass_assignments": null,
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "USB SS",
+        "pattern": "^/USB Switcher/USB_(RX|TX)[+-]$"
+      },
+      {
+        "netclass": "USB SS",
+        "pattern": "^/Storage/(RX|TX)[+-]$"
+      },
+      {
+        "netclass": "eMMC Data",
+        "pattern": "*/Storage/DATA*"
+      },
+      {
+        "netclass": "USB Data",
+        "pattern": "/*USB_*D*"
+      },
+      {
+        "netclass": "Power 500mA",
+        "pattern": "*VBUS*"
+      },
+      {
+        "netclass": "Power 500mA",
+        "pattern": "*+*V*"
+      },
+      {
+        "netclass": "Power 500mA",
+        "pattern": "GND*"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {

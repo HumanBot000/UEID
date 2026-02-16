@@ -4269,7 +4269,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -63.5 0)
 				(length 7.62)
 				(name "NC"
@@ -5705,7 +5705,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -15.24 0)
 				(length 7.62)
 				(name "NC"
@@ -6713,7 +6713,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 50.8 -35.56 180)
 				(length 7.62)
 				(name "NC"
@@ -7591,7 +7591,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -30.48 0)
 				(length 7.62)
 				(name "NC"
@@ -7789,7 +7789,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -58.42 0)
 				(length 7.62)
 				(name "NC"
@@ -8419,7 +8419,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 50.8 -25.4 180)
 				(length 7.62)
 				(name "NC"
@@ -8437,7 +8437,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 50.8 -27.94 180)
 				(length 7.62)
 				(name "NC"
@@ -9927,7 +9927,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -109.22 0)
 				(length 7.62)
 				(name "NC"
@@ -9945,7 +9945,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -111.76 0)
 				(length 7.62)
 				(name "NC"
@@ -9963,7 +9963,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -114.3 0)
 				(length 7.62)
 				(name "NC"
@@ -9981,7 +9981,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -116.84 0)
 				(length 7.62)
 				(name "NC"
@@ -9999,7 +9999,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -119.38 0)
 				(length 7.62)
 				(name "NC"
@@ -10017,7 +10017,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 50.8 -7.62 180)
 				(length 7.62)
 				(name "NC"
@@ -10035,7 +10035,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 50.8 -10.16 180)
 				(length 7.62)
 				(name "NC"
@@ -10053,7 +10053,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 50.8 -12.7 180)
 				(length 7.62)
 				(name "NC"
@@ -10071,7 +10071,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 50.8 -15.24 180)
 				(length 7.62)
 				(name "NC"
@@ -10089,7 +10089,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 50.8 -17.78 180)
 				(length 7.62)
 				(name "NC"
@@ -10143,7 +10143,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 50.8 -25.4 180)
 				(length 7.62)
 				(name "NC"
@@ -10179,7 +10179,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 50.8 -30.48 180)
 				(length 7.62)
 				(name "NC"
@@ -10197,7 +10197,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 50.8 -33.02 180)
 				(length 7.62)
 				(name "NC"
@@ -10251,7 +10251,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 50.8 -40.64 180)
 				(length 7.62)
 				(name "NC"
@@ -10269,7 +10269,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 50.8 -43.18 180)
 				(length 7.62)
 				(name "NC"
@@ -10377,7 +10377,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 50.8 -58.42 180)
 				(length 7.62)
 				(name "NC"
@@ -10395,7 +10395,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 50.8 -60.96 180)
 				(length 7.62)
 				(name "NC"
@@ -10629,7 +10629,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 50.8 -93.98 180)
 				(length 7.62)
 				(name "NC"
@@ -10809,7 +10809,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 50.8 -119.38 180)
 				(length 7.62)
 				(name "NC"
@@ -10957,7 +10957,7 @@
 					(type none)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 0 0)
 				(length 7.62)
 				(name "NC"
@@ -10975,7 +10975,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -2.54 0)
 				(length 7.62)
 				(name "NC"
@@ -11083,7 +11083,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -17.78 0)
 				(length 7.62)
 				(name "NC"
@@ -11101,7 +11101,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -20.32 0)
 				(length 7.62)
 				(name "NC"
@@ -11119,7 +11119,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -22.86 0)
 				(length 7.62)
 				(name "NC"
@@ -11137,7 +11137,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -25.4 0)
 				(length 7.62)
 				(name "NC"
@@ -11155,7 +11155,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -27.94 0)
 				(length 7.62)
 				(name "NC"
@@ -11173,7 +11173,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -30.48 0)
 				(length 7.62)
 				(name "NC"
@@ -11191,7 +11191,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -33.02 0)
 				(length 7.62)
 				(name "NC"
@@ -11209,7 +11209,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -35.56 0)
 				(length 7.62)
 				(name "NC"
@@ -11317,7 +11317,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -50.8 0)
 				(length 7.62)
 				(name "NC"
@@ -11335,7 +11335,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -53.34 0)
 				(length 7.62)
 				(name "NC"
@@ -11353,7 +11353,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -55.88 0)
 				(length 7.62)
 				(name "NC"
@@ -11371,7 +11371,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -58.42 0)
 				(length 7.62)
 				(name "NC"
@@ -11389,7 +11389,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -60.96 0)
 				(length 7.62)
 				(name "NC"
@@ -11407,7 +11407,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -63.5 0)
 				(length 7.62)
 				(name "NC"
@@ -11425,7 +11425,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -66.04 0)
 				(length 7.62)
 				(name "NC"
@@ -11443,7 +11443,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -68.58 0)
 				(length 7.62)
 				(name "NC"
@@ -11461,7 +11461,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -71.12 0)
 				(length 7.62)
 				(name "NC"
@@ -11497,7 +11497,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -76.2 0)
 				(length 7.62)
 				(name "NC"
@@ -11533,7 +11533,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -81.28 0)
 				(length 7.62)
 				(name "NC"
@@ -11569,7 +11569,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -86.36 0)
 				(length 7.62)
 				(name "NC"
@@ -11587,7 +11587,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -88.9 0)
 				(length 7.62)
 				(name "NC"
@@ -11605,7 +11605,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -91.44 0)
 				(length 7.62)
 				(name "NC"
@@ -11623,7 +11623,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -93.98 0)
 				(length 7.62)
 				(name "NC"
@@ -11641,7 +11641,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 0 180)
 				(length 7.62)
 				(name "NC"
@@ -11659,7 +11659,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -2.54 180)
 				(length 7.62)
 				(name "NC"
@@ -11677,7 +11677,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -5.08 180)
 				(length 7.62)
 				(name "NC"
@@ -11731,7 +11731,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -12.7 180)
 				(length 7.62)
 				(name "NC"
@@ -11749,7 +11749,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -15.24 180)
 				(length 7.62)
 				(name "NC"
@@ -11767,7 +11767,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -17.78 180)
 				(length 7.62)
 				(name "NC"
@@ -11785,7 +11785,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -20.32 180)
 				(length 7.62)
 				(name "NC"
@@ -11803,7 +11803,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -22.86 180)
 				(length 7.62)
 				(name "NC"
@@ -11821,7 +11821,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -25.4 180)
 				(length 7.62)
 				(name "NC"
@@ -11875,7 +11875,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -33.02 180)
 				(length 7.62)
 				(name "NC"
@@ -11893,7 +11893,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -35.56 180)
 				(length 7.62)
 				(name "NC"
@@ -11911,7 +11911,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -38.1 180)
 				(length 7.62)
 				(name "NC"
@@ -11929,7 +11929,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -40.64 180)
 				(length 7.62)
 				(name "NC"
@@ -11947,7 +11947,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -43.18 180)
 				(length 7.62)
 				(name "NC"
@@ -11965,7 +11965,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -45.72 180)
 				(length 7.62)
 				(name "NC"
@@ -12091,7 +12091,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -63.5 180)
 				(length 7.62)
 				(name "NC"
@@ -12109,7 +12109,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -66.04 180)
 				(length 7.62)
 				(name "NC"
@@ -12127,7 +12127,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -68.58 180)
 				(length 7.62)
 				(name "NC"
@@ -12145,7 +12145,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -71.12 180)
 				(length 7.62)
 				(name "NC"
@@ -12163,7 +12163,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -73.66 180)
 				(length 7.62)
 				(name "NC"
@@ -12181,7 +12181,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -76.2 180)
 				(length 7.62)
 				(name "NC"
@@ -12199,7 +12199,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -78.74 180)
 				(length 7.62)
 				(name "NC"
@@ -12217,7 +12217,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -81.28 180)
 				(length 7.62)
 				(name "NC"
@@ -12235,7 +12235,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -83.82 180)
 				(length 7.62)
 				(name "NC"
@@ -12253,7 +12253,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -86.36 180)
 				(length 7.62)
 				(name "NC"
@@ -12271,7 +12271,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -88.9 180)
 				(length 7.62)
 				(name "NC"
@@ -12289,7 +12289,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -91.44 180)
 				(length 7.62)
 				(name "NC"
@@ -12307,7 +12307,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -93.98 180)
 				(length 7.62)
 				(name "NC"
@@ -12325,7 +12325,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -96.52 180)
 				(length 7.62)
 				(name "NC"
@@ -12393,7 +12393,7 @@
 					(type none)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 0 0)
 				(length 7.62)
 				(name "NC"
@@ -12411,7 +12411,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -2.54 0)
 				(length 7.62)
 				(name "NC"
@@ -12429,7 +12429,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -5.08 0)
 				(length 7.62)
 				(name "NC"
@@ -12483,7 +12483,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -12.7 0)
 				(length 7.62)
 				(name "NC"
@@ -12501,7 +12501,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -15.24 0)
 				(length 7.62)
 				(name "NC"
@@ -12519,7 +12519,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -17.78 0)
 				(length 7.62)
 				(name "NC"
@@ -12537,7 +12537,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -20.32 0)
 				(length 7.62)
 				(name "NC"
@@ -12555,7 +12555,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -22.86 0)
 				(length 7.62)
 				(name "NC"
@@ -12573,7 +12573,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -25.4 0)
 				(length 7.62)
 				(name "NC"
@@ -12627,7 +12627,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -33.02 0)
 				(length 7.62)
 				(name "NC"
@@ -12645,7 +12645,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -35.56 0)
 				(length 7.62)
 				(name "NC"
@@ -12663,7 +12663,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -38.1 0)
 				(length 7.62)
 				(name "NC"
@@ -12681,7 +12681,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -40.64 0)
 				(length 7.62)
 				(name "NC"
@@ -12699,7 +12699,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -43.18 0)
 				(length 7.62)
 				(name "NC"
@@ -12717,7 +12717,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -45.72 0)
 				(length 7.62)
 				(name "NC"
@@ -12843,7 +12843,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -63.5 0)
 				(length 7.62)
 				(name "NC"
@@ -12861,7 +12861,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -66.04 0)
 				(length 7.62)
 				(name "NC"
@@ -12879,7 +12879,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -68.58 0)
 				(length 7.62)
 				(name "NC"
@@ -12897,7 +12897,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -71.12 0)
 				(length 7.62)
 				(name "NC"
@@ -12915,7 +12915,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -73.66 0)
 				(length 7.62)
 				(name "NC"
@@ -12933,7 +12933,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -76.2 0)
 				(length 7.62)
 				(name "NC"
@@ -12951,7 +12951,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -78.74 0)
 				(length 7.62)
 				(name "NC"
@@ -12969,7 +12969,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -81.28 0)
 				(length 7.62)
 				(name "NC"
@@ -12987,7 +12987,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -83.82 0)
 				(length 7.62)
 				(name "NC"
@@ -13005,7 +13005,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -86.36 0)
 				(length 7.62)
 				(name "NC"
@@ -13023,7 +13023,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -88.9 0)
 				(length 7.62)
 				(name "NC"
@@ -13041,7 +13041,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 0 -91.44 0)
 				(length 7.62)
 				(name "NC"
@@ -13077,7 +13077,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 0 180)
 				(length 7.62)
 				(name "NC"
@@ -13095,7 +13095,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -2.54 180)
 				(length 7.62)
 				(name "NC"
@@ -13113,7 +13113,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -5.08 180)
 				(length 7.62)
 				(name "NC"
@@ -13131,7 +13131,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -7.62 180)
 				(length 7.62)
 				(name "NC"
@@ -13167,7 +13167,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -12.7 180)
 				(length 7.62)
 				(name "NC"
@@ -13185,7 +13185,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -15.24 180)
 				(length 7.62)
 				(name "NC"
@@ -13203,7 +13203,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -17.78 180)
 				(length 7.62)
 				(name "NC"
@@ -13293,7 +13293,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -30.48 180)
 				(length 7.62)
 				(name "NC"
@@ -13311,7 +13311,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -33.02 180)
 				(length 7.62)
 				(name "NC"
@@ -13329,7 +13329,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -35.56 180)
 				(length 7.62)
 				(name "NC"
@@ -13347,7 +13347,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -38.1 180)
 				(length 7.62)
 				(name "NC"
@@ -13365,7 +13365,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -40.64 180)
 				(length 7.62)
 				(name "NC"
@@ -13383,7 +13383,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -43.18 180)
 				(length 7.62)
 				(name "NC"
@@ -13401,7 +13401,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -45.72 180)
 				(length 7.62)
 				(name "NC"
@@ -13419,7 +13419,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -48.26 180)
 				(length 7.62)
 				(name "NC"
@@ -13437,7 +13437,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -50.8 180)
 				(length 7.62)
 				(name "NC"
@@ -13455,7 +13455,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -53.34 180)
 				(length 7.62)
 				(name "NC"
@@ -13473,7 +13473,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -55.88 180)
 				(length 7.62)
 				(name "NC"
@@ -13527,7 +13527,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -63.5 180)
 				(length 7.62)
 				(name "NC"
@@ -13563,7 +13563,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -68.58 180)
 				(length 7.62)
 				(name "NC"
@@ -13581,7 +13581,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -71.12 180)
 				(length 7.62)
 				(name "NC"
@@ -13599,7 +13599,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -73.66 180)
 				(length 7.62)
 				(name "NC"
@@ -13617,7 +13617,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -76.2 180)
 				(length 7.62)
 				(name "NC"
@@ -13635,7 +13635,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -78.74 180)
 				(length 7.62)
 				(name "NC"
@@ -13653,7 +13653,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -81.28 180)
 				(length 7.62)
 				(name "NC"
@@ -13671,7 +13671,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -83.82 180)
 				(length 7.62)
 				(name "NC"
@@ -13689,7 +13689,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -86.36 180)
 				(length 7.62)
 				(name "NC"
@@ -13707,7 +13707,7 @@
 					)
 				)
 			)
-			(pin no_connect line
+			(pin free line
 				(at 40.64 -88.9 180)
 				(length 7.62)
 				(name "NC"
